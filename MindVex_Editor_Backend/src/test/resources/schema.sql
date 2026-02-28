@@ -1,0 +1,3 @@
+CREATE SCHEMA IF NOT EXISTS code_intelligence;
+CREATE SCHEMA IF NOT EXISTS git_analytics;
+CREATE SCHEMA IF NOT EXISTS code_graph;
